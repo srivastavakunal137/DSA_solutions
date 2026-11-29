@@ -9,6 +9,8 @@
 // Mistake I made: original array ke pichle interval (intervals[i-1]) se compare kar raha tha,
 //                 ans.back() se karna tha. Last interval push karna bhi bhool gaya tha.
 
+// NOTE:  THIS SAME LOGIC APPLIES FOR (GFG) MERGE INTERVALS 
+
 class Solution {
 public:
     vector<vector<int>> merge(vector<vector<int>>& intervals) {
